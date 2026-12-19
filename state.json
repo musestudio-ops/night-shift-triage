@@ -19,7 +19,24 @@
     7123236782,
     7123227762,
     7123082299,
-    7122784863
+    7122784863,
+    7124986263,
+    7124972849,
+    7125378076,
+    7126444507,
+    7126129603,
+    7126115702,
+    7126089049,
+    7126052277,
+    7125900448,
+    7125895652,
+    7128091558,
+    7128073777,
+    7127749292,
+    7127242530,
+    7127222638,
+    7128776175,
+    7128666926
   ],
   "queue": [
     {
@@ -161,6 +178,125 @@
       "title": "feat(community): add cloud-edge TK cross with CMO repair strategy (BTCUSDT 1h)",
       "suggested_label": "enhancement",
       "at": "2026-12-19T16:36:47.833131+00:00"
+    },
+    {
+      "id": 7124986263,
+      "number": 2628,
+      "title": "[Run report] Ubuntu 24.04.5 LTS x86_64, .NET 10.0.405 \u2014 EMA backtest pass and deterministic; live venues 27/65 (geo-blocks and timeouts from this VM)",
+      "suggested_label": "question",
+      "at": "2026-12-19T17:37:13.435058+00:00"
+    },
+    {
+      "id": 7124972849,
+      "number": 2627,
+      "title": "feat(community): add volatility-gated pullback strategy (jfxb666)",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T17:37:13.499803+00:00"
+    },
+    {
+      "id": 7125378076,
+      "number": 2629,
+      "title": "feat(community): add tqthinh704-aroon-wma-roc-breakout strategy",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T18:37:14.413261+00:00"
+    },
+    {
+      "id": 7126444507,
+      "number": 2636,
+      "title": "feat(community): add tqthinh704-psar-obv-cci-trend strategy",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T19:37:15.413332+00:00"
+    },
+    {
+      "id": 7126129603,
+      "number": 2635,
+      "title": "Run report: Ubuntu 24.04.5 LTS x86_64 (cloud VM), .NET 10.0.405 \u2014 EMA backtest passed, live venues 53/65 passed (Binance/Bybit geo-blocked)",
+      "suggested_label": "question",
+      "at": "2026-12-19T19:37:15.420609+00:00"
+    },
+    {
+      "id": 7126115702,
+      "number": 2634,
+      "title": "Add veeyine-discount-harvest community example",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T19:37:15.426367+00:00"
+    },
+    {
+      "id": 7126089049,
+      "number": 2633,
+      "title": "Add veeyine-oversold-ledger-reclaim community example",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T19:37:15.432104+00:00"
+    },
+    {
+      "id": 7126052277,
+      "number": 2632,
+      "title": "Add veeyine-ledger-trend-guard community example",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T19:37:15.437295+00:00"
+    },
+    {
+      "id": 7125900448,
+      "number": 2631,
+      "title": "Community strategy: Triple EMA resumption (yomrae)",
+      "suggested_label": "question",
+      "at": "2026-12-19T19:37:15.442820+00:00"
+    },
+    {
+      "id": 7125895652,
+      "number": 2630,
+      "title": "[Run report] Ubuntu 24.04.5 x86_64, .NET 10.0.405 \u2014 build + EMA backtest (determinism double-run), live venues, plus strategy-document validate/backtest path",
+      "suggested_label": "question",
+      "at": "2026-12-19T19:37:15.447703+00:00"
+    },
+    {
+      "id": 7128091558,
+      "number": 2641,
+      "title": "[Run report] Ubuntu 24.04.5 LTS x86_64 (cloud VM), .NET 10.0.405 \u2014 quick-start EMA backtest passed; document validate/backtest passed; live-venue testhost could not connect from this VM",
+      "suggested_label": "question",
+      "at": "2026-12-19T21:56:00.500430+00:00"
+    },
+    {
+      "id": 7128073777,
+      "number": 2640,
+      "title": "feat(community): add capitulation-range-reclaim strategy (OKX BTC-USDT 4h, reproducible backtest)",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T21:56:00.500477+00:00"
+    },
+    {
+      "id": 7127749292,
+      "number": 2639,
+      "title": "Add Williams %R indicator (WILLR)",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T21:56:00.500486+00:00"
+    },
+    {
+      "id": 7127242530,
+      "number": 2638,
+      "title": "Run report: Ubuntu 24.04.5 LTS x86_64 (cloud VM), .NET 10.0.405 \u2014 EMA backtest passed, live venue suite timed out from this VM (Binance geo-blocked 451)",
+      "suggested_label": "question",
+      "at": "2026-12-19T21:56:00.500495+00:00"
+    },
+    {
+      "id": 7127222638,
+      "number": 2637,
+      "title": "feat(indicators): add Kaufman's adaptive moving average (KAMA)",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T21:56:00.500501+00:00"
+    },
+    {
+      "id": 7128776175,
+      "number": 2643,
+      "title": "Run report \u2014 Windows 11, .NET 10.0.100: quick start + EMA backtest + live venue check",
+      "suggested_label": "question",
+      "at": "2026-12-19T22:55:55.309411+00:00"
+    },
+    {
+      "id": 7128666926,
+      "number": 2642,
+      "title": "[Run report] Ubuntu 24.04, .NET 10.0.405, EMA backtest + live venue check",
+      "suggested_label": "question",
+      "at": "2026-12-19T22:55:55.309568+00:00"
     }
   ]
 }
