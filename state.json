@@ -1,0 +1,166 @@
+{
+  "done": [
+    7124340035,
+    7123611944,
+    7123594939,
+    7123581512,
+    7123554686,
+    7123507792,
+    7123507315,
+    7123506729,
+    7123422276,
+    7123417613,
+    7123414138,
+    7123411119,
+    7123408193,
+    7123403536,
+    7123385825,
+    7123247180,
+    7123236782,
+    7123227762,
+    7123082299,
+    7122784863
+  ],
+  "queue": [
+    {
+      "id": 7124340035,
+      "number": 2626,
+      "title": "feat(indicators): add Williams %R (WILLR)",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.792911+00:00"
+    },
+    {
+      "id": 7123611944,
+      "number": 2625,
+      "title": "Add simple EMA crossover community strategy by ta77130",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.795351+00:00"
+    },
+    {
+      "id": 7123594939,
+      "number": 2624,
+      "title": "Add community strategy: RSI snap-back with EMA trend filter",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.796450+00:00"
+    },
+    {
+      "id": 7123581512,
+      "number": 2623,
+      "title": "fix(backtest): keep catalogs whose paths differ only in case apart",
+      "suggested_label": "question",
+      "at": "2026-12-19T16:36:47.797378+00:00"
+    },
+    {
+      "id": 7123554686,
+      "number": 2622,
+      "title": "fix(documents): keep the sign of an ind.slope percentage when the older value is negative",
+      "suggested_label": "question",
+      "at": "2026-12-19T16:36:47.798215+00:00"
+    },
+    {
+      "id": 7123507792,
+      "number": 2621,
+      "title": "Add Adaptive ATR Momentum Pullback community strategy",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.799083+00:00"
+    },
+    {
+      "id": 7123507315,
+      "number": 2620,
+      "title": "[Run Report] Debian 13 (trixie) x86_64 \u2014 .NET 10.0.405 \u2014 Quick start + 65/65 Live Venue Tests Passed",
+      "suggested_label": "question",
+      "at": "2026-12-19T16:36:47.800123+00:00"
+    },
+    {
+      "id": 7123506729,
+      "number": 2619,
+      "title": "feat(community): add profit44-keltner-aroon-pullback strategy (Binance ETHUSDT 1h)",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.801642+00:00"
+    },
+    {
+      "id": 7123422276,
+      "number": 2618,
+      "title": "[Run report] Windows 11 (10.0.26300), .NET 10.0.405 \u2014 build OK, EMA backtest OK (0.205s), live venues 65/65 passed",
+      "suggested_label": "question",
+      "at": "2026-12-19T16:36:47.803144+00:00"
+    },
+    {
+      "id": 7123417613,
+      "number": 2617,
+      "title": "feat(examples): add Gate spot BTC/USDT sandbox EMA cross configuration",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.804341+00:00"
+    },
+    {
+      "id": 7123414138,
+      "number": 2616,
+      "title": "feat(community): add shangyuexu3-code Bollinger-MFI mean-reversion strategy",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.805808+00:00"
+    },
+    {
+      "id": 7123411119,
+      "number": 2615,
+      "title": "feat(community): add shangyuexu3-code Supertrend-ADX regime trend strategy",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.807510+00:00"
+    },
+    {
+      "id": 7123408193,
+      "number": 2614,
+      "title": "feat(community): add shangyuexu3-code Donchian-CMO volatility breakout strategy",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.808662+00:00"
+    },
+    {
+      "id": 7123403536,
+      "number": 2613,
+      "title": "feat(indicators): add Williams %R (WILLR) indicator with tests and docs",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.809930+00:00"
+    },
+    {
+      "id": 7123385825,
+      "number": 2612,
+      "title": "feat(community): add tqthinh704-vwap-macd-rsi-trend strategy",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.811555+00:00"
+    },
+    {
+      "id": 7123247180,
+      "number": 2611,
+      "title": "[Run report] abasri \u2014 Ubuntu 24.04.5 LTS x86_64, .NET 10.0.405, build + EMA backtest pass, live venues geo-blocked",
+      "suggested_label": "question",
+      "at": "2026-12-19T16:36:47.813133+00:00"
+    },
+    {
+      "id": 7123236782,
+      "number": 2610,
+      "title": "Run report: Windows 11 Enterprise 25H2 (Build 26200) / .NET 10.0.405",
+      "suggested_label": "question",
+      "at": "2026-12-19T16:36:47.814858+00:00"
+    },
+    {
+      "id": 7123227762,
+      "number": 2609,
+      "title": "community: chop-only VWAP band reclaim, MFI-gated (abasri)",
+      "suggested_label": "question",
+      "at": "2026-12-19T16:36:47.821180+00:00"
+    },
+    {
+      "id": 7123082299,
+      "number": 2608,
+      "title": "Community strategy claim: failed-breakdown reclaim after volatility compression (BTCUSDT 1h)",
+      "suggested_label": "bug",
+      "at": "2026-12-19T16:36:47.827656+00:00"
+    },
+    {
+      "id": 7122784863,
+      "number": 2607,
+      "title": "feat(community): add cloud-edge TK cross with CMO repair strategy (BTCUSDT 1h)",
+      "suggested_label": "enhancement",
+      "at": "2026-12-19T16:36:47.833131+00:00"
+    }
+  ]
+}
