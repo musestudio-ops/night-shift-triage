@@ -1,0 +1,1 @@
+{"dependencies":{"@future-agi/omega-core":"^1.8.2","@future-agi/omega-memory":"^1.8.2","@future-agi/omega-sdk":"^1.8.2"},"description":"Omega agent team (triage + reporter) for the Night Shift issue-triage crew. Muse Studio.","engines":{"node":">=22.18"},"name":"night-shift-triage-omega","private":true,"scripts":{"cycle":"node triage-crew.mjs"},"type":"module","version":"1.0.0"}
